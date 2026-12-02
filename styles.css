@@ -150,6 +150,7 @@ body {
    the hero's video, the gallery's wallpaper, the ceremonies' maroon, the
    closing picture - paint over it, so it shows exactly where the cream
    does. */
+   
 body::before {
   content: "";
   position: absolute;
@@ -3027,8 +3028,8 @@ body::before {
   width: calc(98 * var(--u));
   aspect-ratio: 1 / 1;
   background-color: currentColor;
-  -webkit-mask: url("../symbols/_ganesha.svg") center / contain no-repeat;
-  mask: url("../symbols/_ganesha.svg") center / contain no-repeat;
+  -webkit-mask: url("./symbols/_ganesha.svg") center / contain no-repeat;
+  mask: url("./symbols/_ganesha.svg") center / contain no-repeat;
 }
 
 .royale-card__mantra,

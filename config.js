@@ -30,14 +30,14 @@
   // identical choice in every template. Add a tradition, script or symbol in
   // one and add it to the others.
   const SYMBOLS = [
-    { id: 'ganesha', label: 'Ganesha', src: '../symbols/_ganesha.svg' },
-    { id: 'buddha', label: 'Buddha', src: '../symbols/_buddha.svg' },
-    { id: 'sindhi', label: 'Jhulelal', src: '../symbols/_sindhi.svg' },
-    { id: 'sikh', label: 'Ik Onkar', src: '../symbols/_sikh.svg' },
-    { id: 'jain', label: 'Ahimsa symbol', src: '../symbols/_jain.svg' },
-    { id: 'buddhist', label: 'Dharma wheel', src: '../symbols/_buddhist.svg' },
-    { id: 'parsi', label: 'Faravahar', src: '../symbols/_parsi.svg' },
-    { id: 'christian', label: 'Cross', src: '../symbols/_christian.svg' },
+    { id: 'ganesha', label: 'Ganesha', src: './symbols/_ganesha.svg' },
+    { id: 'buddha', label: 'Buddha', src: './symbols/_buddha.svg' },
+    { id: 'sindhi', label: 'Jhulelal', src: './symbols/_sindhi.svg' },
+    { id: 'sikh', label: 'Ik Onkar', src: './symbols/_sikh.svg' },
+    { id: 'jain', label: 'Ahimsa symbol', src: './symbols/_jain.svg' },
+    { id: 'buddhist', label: 'Dharma wheel', src: './symbols/_buddhist.svg' },
+    { id: 'parsi', label: 'Faravahar', src: './symbols/_parsi.svg' },
+    { id: 'christian', label: 'Cross', src: './symbols/_christian.svg' },
     { id: 'none', label: 'None', src: '' },
   ];
 
@@ -172,7 +172,7 @@
   // The wedding date IS the Vivaah date - every other rite is scheduled
   // relative to it, in the order the rites actually run (the same offsets the
   // editor re-applies when the host moves the date).
-  const VIVAAH_ISO = isoDaysFromNow(15);
+  const VIVAAH_ISO = '2027-02-21';
 
   /**
    * The frames a gallery starts with. How many of them are taken depends on who
@@ -191,14 +191,14 @@
    * their own three are what load.
    */
   const GALLERY_STARTERS = [
-    { type: 'portrait', image: '', placeholder: true, caption: '#howitstarted', hang: 118 },
-    { type: 'landscape', image: '', placeholder: true, caption: '#adventures', hang: 150 },
+    { type: 'portrait', image: 'media/howitstarted.jpeg', placeholder: true, caption: '#howitstarted', hang: 118 },
+    { type: 'landscape', image: 'media/adventures.jpeg', placeholder: true, caption: '#adventures', hang: 150 },
     { type: 'story', text: 'Some stories begin with grand gestures. Ours started with a simple conversation.', hang: 86 },
-    { type: 'portrait', image: '', placeholder: true, caption: '#thelittlethings', hang: 132 },
-    { type: 'landscape', image: '', placeholder: true, caption: '#everyday', hang: 100 },
+    { type: 'portrait', image: 'media/thelittlethings.jpeg', placeholder: true, caption: '#thelittlethings', hang: 132 },
+    { type: 'landscape', image: 'media/everyday.jpeg', placeholder: true, caption: '#everyday', hang: 100 },
     { type: 'story', text: "Friendship grew into something more, and we realized life's best moments were the ones we shared together.", hang: 120 },
-    { type: 'portrait', image: '', placeholder: true, caption: '#foreverbegins', hang: 150 },
-    { type: 'landscape', image: '', placeholder: true, caption: '#usforever', hang: 92 },
+    { type: 'portrait', image: 'media/foreverbegins.jpeg', placeholder: true, caption: '#foreverbegins', hang: 150 },
+    { type: 'landscape', image: 'media/usforever.jpeg', placeholder: true, caption: '#usforever', hang: 92 },
   ];
 
   const DEFAULTS = {
@@ -207,11 +207,11 @@
 
     invocation: { symbol: 'ganesha', religion: 'hindu', script: 'devanagari', custom: '' },
 
-    brideName: 'Harsh Lalwala',
-    groomName: 'Kaushik',
+    brideName: 'Drashti',
+    groomName: 'Rohan',
     // Derived (see syncDerived) - kept flat for the platform's own EventData.
-    title: 'Harsh Lalwala & Kaushik',
-    hostNames: ['Harsh Lalwala', 'Kaushik'],
+    title: 'Rohan & Drashti',
+    hostNames: ['Rohan', 'Drashti'],
 
     // The gate's card, under the invocation.
     introNote: 'we cordially invite you to grace the auspicious occasion of the marriage of…',
@@ -225,27 +225,27 @@
     // off, so removing one is reversible.
     groomFamily: {
       enabled: true,
-      name: 'Chi. Kaushik Sharma',
+      name: 'Chi. Rohan Shah',
       relLabel: 'Son of',
-      parentA: 'Shri Ramesh Chandra Sharma',
-      parentB: 'Smt. Sunita Sharma',
-      parentJoin: '&',
-      grandLabel: 'Grandson of',
-      grandA: 'Late Shri Pandit Brij Mohan Sharma',
-      grandB: 'Late Smt. Kamla Devi Sharma',
-      grandJoin: '&',
+      parentA: 'Shri Bipinchandra Shah',
+      parentB: 'Smt. Belaben Shah',
+      // parentJoin: '&',
+      // grandLabel: 'Grandson of',
+      // grandA: 'Late Shri Pandit Brij Mohan Sharma',
+      // grandB: 'Late Smt. Kamla Devi Sharma',
+      // grandJoin: '&',
     },
     brideFamily: {
       enabled: true,
-      name: 'Kum. Harsh Lalwala Verma',
+      name: 'Kum. Drashti Shah',
       relLabel: 'Daughter of',
-      parentA: 'Shri Rajesh Kumar Verma',
-      parentB: 'Smt. Meera Verma',
-      parentJoin: '&',
-      grandLabel: 'Granddaughter of',
-      grandA: 'Late Shri Hari Prasad Verma',
-      grandB: 'Late Smt. Shanti Devi Verma',
-      grandJoin: '&',
+      parentA: 'Shri Narendrakumar Shah',
+      parentB: 'Smt. Diptiben Shah',
+      // parentJoin: '&',
+      // grandLabel: 'Granddaughter of',
+      // grandA: 'Late Shri Hari Prasad Verma',
+      // grandB: 'Late Smt. Shanti Devi Verma',
+      // grandJoin: '&',
     },
 
     // The hanging gallery. `type` picks the frame - a portrait or landscape
@@ -282,10 +282,10 @@
       enabled: true,
       lead: 'With Best Compliments From:',
       lines: [
-        'Shri Suresh Sharma & Family (Chacha-Chachi)',
-        'Shri Manoj Sharma & Family (Tau-Tai)',
-        'Smt. Asha Gupta & Family (Bua)',
-        'Shri Rajendra Mehta & Family (Mama-Mami)',
+        'Shah Family',
+        // 'Shri Manoj Sharma & Family (Tau-Tai)',
+        // 'Smt. Asha Gupta & Family (Bua)',
+        // 'Shri Rajendra Mehta & Family (Mama-Mami)',
       ],
     },
 

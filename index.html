@@ -1,40 +1,32 @@
 <!doctype html>
 <html lang="en">
 
-
-<!-- Mirrored from https://www.itsbalcony.com/templates/royale/index.html by HTTrack Website Copier/3.x [XR&CO], Wed, 02 Dec 2026 10:48:27 GMT -->
 <head>
     <meta charset="utf-8">
+    <title>Rohan & Drashti | Wedding Invitation</title>
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-    <title>Royale - Wedding Invitation</title>
+    <meta property="og:title" content="Rohan & Drashti | Wedding Invitation" />
+    <meta property="og:description" content="Join us in celebrating the wedding of Rohan & Drashti." />
+    <meta property="og:url" content="https://rohandrashti-forever.vercel.app/" />
+    <meta property="og:image" content="https://rohandrashti-forever.vercel.app/assets/preview.jpg" />
+    <meta property="og:type" content="website" />
 
-    <!-- Fraunces (cover greeting) and Cormorant Garamond (couple names) are
-         self-hosted - see ../_platform/vendor/fonts/fonts.css for why. -->
-    <link rel="stylesheet" href="../_platform/vendor/fonts/fonts.css">
-
-    <!-- The invocation's Devanagari face - the same Tiro Devanagari Sanskrit
-         papercut and rose-invitation use, since Fraunces carries no Devanagari. -->
-    <link rel="preconnect" href="../../../fonts.googleapis.com/index.html">
-    <link rel="preconnect" href="../../../fonts.gstatic.com/index.html" crossorigin>
-    <link rel="stylesheet" href="../../../fonts.googleapis.com/css28975.css?family=Tiro+Devanagari+Sanskrit&amp;display=swap">
-
-    <!-- crossorigin because the symbol is painted as a CSS mask, and masks are
-         fetched in CORS mode - without it the preload would not be reused. -->
-    <link rel="preload" as="image" href="../symbols/_ganesha.svg" crossorigin>
-    <!-- Hidden behind the gate on load, but the first thing the guest sees
-         once the doors open - fetched up front so it is never late. Only the
-         one for this viewport: the video's poster on a phone, the mandap
-         picture from 700px up, which is where the hero switches between them. -->
+    <link rel="stylesheet" href="./_platform/vendor/fonts/fonts.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Sanskrit&display=swap">
+    <link rel="icon" type="image/png" sizes="32x32" href="symbols/_ganesha.svg" />
+    <link rel="preload" as="image" href="symbols/_ganesha.svg" crossorigin>
     <link rel="preload" as="image" href="media/garden_palace_poster.webp" media="(max-width: 699px)">
     <link rel="preload" as="image" href="media/mandap_dusk.webp" media="(min-width: 700px)">
 
     <!-- The shared platform chrome's own styling: the toolbar, the RSVP block
          and the music control. Before styles.css, so this template can
          override any of it. -->
-    <link rel="stylesheet" href="../_platform/toolbar.css">
-    <link rel="stylesheet" href="../_platform/rsvp.css">
-    <link rel="stylesheet" href="../_platform/music.css">
-    <link rel="stylesheet" href="../_platform/scroll-cue.css">
+    <link rel="stylesheet" href="./_platform/toolbar.css">
+    <link rel="stylesheet" href="./_platform/rsvp.css">
+    <link rel="stylesheet" href="./_platform/music.css">
+    <link rel="stylesheet" href="./_platform/scroll-cue.css">
 
     <link rel="stylesheet" href="styles.css">
     <!-- Editing chrome - inert outside ?edit=1 (see editor.css). -->
@@ -120,26 +112,32 @@
             <span class="royale-card__cue ry-plaque" aria-hidden="true">
                 <svg class="ry-plaque__frame" viewBox="0 0 300 78" fill="none" focusable="false">
                     <g filter="url(#ryCueInset)">
-                        <path class="ry-plaque__fill" d="M8 34C6.5 36.5 6 38.5 4 39C6 39.5 6.5 41.5 8 44C9.5 46.5 10 49 12.5 49C12.6667 53.3333 15.8 62 27 62C26.8333 66 28.6 74 37 74H263C271.4 74 273.167 66 273 62C284.2 62 287.333 53.3333 287.5 49C290 49 290.5 46.5 292 44C293.5 41.5 294 39.5 296 39C294 38.5 293.5 36.5 292 34C290.5 31.5 290 29 287.5 29C287.333 24.6667 284.2 16 273 16C273.167 12 271.4 4 263 4H37C28.6 4 26.8333 12 27 16C15.8 16 12.6667 24.6667 12.5 29C10 29 9.5 31.5 8 34Z"/>
-                        <path d="M263 2C267.981 2 271.145 4.44 272.937 7.4854C274.202 9.6369 274.772 12.0548 274.947 14.085C280.075 14.5379 283.629 16.7741 285.938 19.6123C287.975 22.1148 288.979 24.9996 289.342 27.3438C289.618 27.4542 289.883 27.588 290.135 27.751C290.87 28.2274 291.393 28.8593 291.789 29.4531C292.178 30.0368 292.511 30.6895 292.8 31.2598C293.105 31.8629 293.384 32.4193 293.715 32.9707C294.122 33.6496 294.46 34.2913 294.745 34.8311C295.042 35.3931 295.268 35.8159 295.495 36.1689C295.917 36.8249 296.177 36.9825 296.485 37.0596C297.376 37.2822 298 38.0823 298 39C298 39.9177 297.376 40.7178 296.485 40.9404C296.177 41.0175 295.917 41.1751 295.495 41.8311C295.268 42.1841 295.042 42.6069 294.745 43.1689C294.46 43.7087 294.122 44.3504 293.715 45.0293C293.384 45.5807 293.105 46.1371 292.8 46.7402C292.511 47.3105 292.178 47.9632 291.789 48.5469C291.393 49.1407 290.87 49.7726 290.135 50.249C289.883 50.4119 289.618 50.5449 289.342 50.6553C288.979 52.9996 287.975 55.8849 285.938 58.3877C283.629 61.2258 280.075 63.4611 274.947 63.9141C274.772 65.9444 274.203 68.3627 272.937 70.5146C271.145 73.56 267.981 76 263 76H37C32.0188 76 28.8553 73.56 27.0635 70.5146C25.7974 68.3627 25.2269 65.9445 25.0518 63.9141C19.925 63.4609 16.3713 61.2257 14.0615 58.3877C12.0246 55.8848 11.0201 52.9997 10.6572 50.6553C10.3815 50.5449 10.1163 50.4118 9.8652 50.249C9.1302 49.7726 8.6068 49.1407 8.2109 48.5469C7.8218 47.9632 7.4891 47.3105 7.2002 46.7402C6.8946 46.1371 6.616 45.5807 6.2852 45.0293C5.8778 44.3504 5.5402 43.7087 5.2549 43.1689C4.9578 42.6069 4.7319 42.1841 4.5049 41.8311C4.0831 41.1751 3.8229 41.0175 3.5146 40.9404C2.6244 40.7178 2 39.9177 2 39C2 38.0823 2.6244 37.2822 3.5146 37.0596C3.8229 36.9825 4.0831 36.8249 4.5049 36.1689C4.7319 35.8159 4.9578 35.3931 5.2549 34.8311C5.5402 34.2913 5.8778 33.6496 6.2852 32.9707C6.616 32.4193 6.8946 31.8629 7.2002 31.2598C7.4891 30.6895 7.8218 30.0368 8.2109 29.4531C8.6068 28.8593 9.1302 28.2274 9.8652 27.751C10.1164 27.5882 10.3814 27.4541 10.6572 27.3438C11.0202 24.9995 12.0248 22.1148 14.0615 19.6123C16.3713 16.7743 19.9249 14.5381 25.0518 14.085C25.227 12.0548 25.7976 9.6369 27.0635 7.4854C28.8553 4.44 32.0188 2 37 2H263Z" stroke="url(#ryCueEdge)" stroke-width="4" stroke-linejoin="round"/>
+                        <path class="ry-plaque__fill"
+                            d="M8 34C6.5 36.5 6 38.5 4 39C6 39.5 6.5 41.5 8 44C9.5 46.5 10 49 12.5 49C12.6667 53.3333 15.8 62 27 62C26.8333 66 28.6 74 37 74H263C271.4 74 273.167 66 273 62C284.2 62 287.333 53.3333 287.5 49C290 49 290.5 46.5 292 44C293.5 41.5 294 39.5 296 39C294 38.5 293.5 36.5 292 34C290.5 31.5 290 29 287.5 29C287.333 24.6667 284.2 16 273 16C273.167 12 271.4 4 263 4H37C28.6 4 26.8333 12 27 16C15.8 16 12.6667 24.6667 12.5 29C10 29 9.5 31.5 8 34Z" />
+                        <path
+                            d="M263 2C267.981 2 271.145 4.44 272.937 7.4854C274.202 9.6369 274.772 12.0548 274.947 14.085C280.075 14.5379 283.629 16.7741 285.938 19.6123C287.975 22.1148 288.979 24.9996 289.342 27.3438C289.618 27.4542 289.883 27.588 290.135 27.751C290.87 28.2274 291.393 28.8593 291.789 29.4531C292.178 30.0368 292.511 30.6895 292.8 31.2598C293.105 31.8629 293.384 32.4193 293.715 32.9707C294.122 33.6496 294.46 34.2913 294.745 34.8311C295.042 35.3931 295.268 35.8159 295.495 36.1689C295.917 36.8249 296.177 36.9825 296.485 37.0596C297.376 37.2822 298 38.0823 298 39C298 39.9177 297.376 40.7178 296.485 40.9404C296.177 41.0175 295.917 41.1751 295.495 41.8311C295.268 42.1841 295.042 42.6069 294.745 43.1689C294.46 43.7087 294.122 44.3504 293.715 45.0293C293.384 45.5807 293.105 46.1371 292.8 46.7402C292.511 47.3105 292.178 47.9632 291.789 48.5469C291.393 49.1407 290.87 49.7726 290.135 50.249C289.883 50.4119 289.618 50.5449 289.342 50.6553C288.979 52.9996 287.975 55.8849 285.938 58.3877C283.629 61.2258 280.075 63.4611 274.947 63.9141C274.772 65.9444 274.203 68.3627 272.937 70.5146C271.145 73.56 267.981 76 263 76H37C32.0188 76 28.8553 73.56 27.0635 70.5146C25.7974 68.3627 25.2269 65.9445 25.0518 63.9141C19.925 63.4609 16.3713 61.2257 14.0615 58.3877C12.0246 55.8848 11.0201 52.9997 10.6572 50.6553C10.3815 50.5449 10.1163 50.4118 9.8652 50.249C9.1302 49.7726 8.6068 49.1407 8.2109 48.5469C7.8218 47.9632 7.4891 47.3105 7.2002 46.7402C6.8946 46.1371 6.616 45.5807 6.2852 45.0293C5.8778 44.3504 5.5402 43.7087 5.2549 43.1689C4.9578 42.6069 4.7319 42.1841 4.5049 41.8311C4.0831 41.1751 3.8229 41.0175 3.5146 40.9404C2.6244 40.7178 2 39.9177 2 39C2 38.0823 2.6244 37.2822 3.5146 37.0596C3.8229 36.9825 4.0831 36.8249 4.5049 36.1689C4.7319 35.8159 4.9578 35.3931 5.2549 34.8311C5.5402 34.2913 5.8778 33.6496 6.2852 32.9707C6.616 32.4193 6.8946 31.8629 7.2002 31.2598C7.4891 30.6895 7.8218 30.0368 8.2109 29.4531C8.6068 28.8593 9.1302 28.2274 9.8652 27.751C10.1164 27.5882 10.3814 27.4541 10.6572 27.3438C11.0202 24.9995 12.0248 22.1148 14.0615 19.6123C16.3713 16.7743 19.9249 14.5381 25.0518 14.085C25.227 12.0548 25.7976 9.6369 27.0635 7.4854C28.8553 4.44 32.0188 2 37 2H263Z"
+                            stroke="url(#ryCueEdge)" stroke-width="4" stroke-linejoin="round" />
                     </g>
                     <defs>
-                        <filter id="ryCueInset" x="0" y="0" width="300" height="86" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
-                            <feFlood flood-opacity="0" result="BackgroundImageFix"/>
-                            <feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
-                            <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
-                            <feOffset dy="8"/>
-                            <feGaussianBlur stdDeviation="6"/>
-                            <feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
-                            <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/>
-                            <feBlend mode="normal" in2="shape" result="effect1_innerShadow"/>
+                        <filter id="ryCueInset" x="0" y="0" width="300" height="86" filterUnits="userSpaceOnUse"
+                            color-interpolation-filters="sRGB">
+                            <feFlood flood-opacity="0" result="BackgroundImageFix" />
+                            <feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape" />
+                            <feColorMatrix in="SourceAlpha" type="matrix"
+                                values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha" />
+                            <feOffset dy="8" />
+                            <feGaussianBlur stdDeviation="6" />
+                            <feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1" />
+                            <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0" />
+                            <feBlend mode="normal" in2="shape" result="effect1_innerShadow" />
                         </filter>
-                        <linearGradient id="ryCueEdge" x1="315" y1="39" x2="-9" y2="38.9999" gradientUnits="userSpaceOnUse">
-                            <stop class="ry-plaque__edge"/>
-                            <stop class="ry-plaque__shine" offset="0.183134"/>
-                            <stop class="ry-plaque__edge" offset="0.525864"/>
-                            <stop class="ry-plaque__shine" offset="0.790922"/>
-                            <stop class="ry-plaque__edge" offset="1"/>
+                        <linearGradient id="ryCueEdge" x1="315" y1="39" x2="-9" y2="38.9999"
+                            gradientUnits="userSpaceOnUse">
+                            <stop class="ry-plaque__edge" />
+                            <stop class="ry-plaque__shine" offset="0.183134" />
+                            <stop class="ry-plaque__edge" offset="0.525864" />
+                            <stop class="ry-plaque__shine" offset="0.790922" />
+                            <stop class="ry-plaque__edge" offset="1" />
                         </linearGradient>
                     </defs>
                 </svg>
@@ -159,8 +157,8 @@
                  wider screen never fetches the video. The poster is its first
                  frame, so nothing jumps when playback begins - and it is what stays
                  up with reduced motion, or wherever a browser declines to play. -->
-            <video class="royale-hero__image royale-hero__video" id="ryHeroVideo" muted loop playsinline
-                preload="auto" data-src="media/garden_palace.mp4" data-poster="media/garden_palace_poster.webp"
+            <video class="royale-hero__image royale-hero__video" id="ryHeroVideo" muted loop playsinline preload="auto"
+                data-src="media/garden_palace.mp4" data-poster="media/garden_palace_poster.webp"
                 data-from="(max-width: 699px)" disablepictureinpicture aria-hidden="true" tabindex="-1"></video>
 
             <!-- From 700px up: the mandap in the palace garden at dusk, a still.
@@ -168,16 +166,16 @@
                  so the phone never fetches the wide picture it does not show. -->
             <picture class="royale-hero__still">
                 <source media="(max-width: 699px)" srcset="media/garden_palace_poster.webp">
-                <img class="royale-hero__image" src="media/mandap_dusk.webp" width="2322" height="1224"
-                    alt="" aria-hidden="true" draggable="false">
+                <img class="royale-hero__image" src="media/mandap_dusk.webp" width="2322" height="1224" alt=""
+                    aria-hidden="true" draggable="false">
             </picture>
 
             <!-- tabindex=-1 so app.js can hand focus here after the gate opens,
                  rather than leaving a keyboard user on a removed element. -->
             <h1 class="royale-couple" id="ryCouple" tabindex="-1">
-                <span class="royale-couple__name" id="ryBrideName">Harsh Lalwala</span>
+                <span class="royale-couple__name" id="ryBrideName">Rohan</span>
                 <span class="royale-couple__amp">&amp;</span>
-                <span class="royale-couple__name" id="ryGroomName">Kaushik</span>
+                <span class="royale-couple__name" id="ryGroomName">Drashti</span>
             </h1>
         </div>
 
@@ -188,7 +186,9 @@
              _platform/scroll-cue.js. -->
         <div class="scroll-cue" aria-hidden="true" data-after-cover data-delay="0">
             <span class="scroll-cue__text">Scroll down</span>
-            <svg class="scroll-cue__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg>
+            <svg class="scroll-cue__arrow" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 9l7 7 7-7" />
+            </svg>
         </div>
     </section>
 
@@ -196,53 +196,6 @@
          (app.js / styles.css "scroll cards"). Same content, ids pattern and
          order as papercut's family cards. -->
     <section class="royale-scrolls royale-families" aria-label="The families">
-        <article class="royale-scroll" id="ryGroomCard" data-card="groomFamily">
-            <!-- Behind the sheet and centred on the card: what shows while the
-                 scroll is still closed, and covered as it unrolls over it. -->
-            <img class="royale-scroll__bloom" src="media/floral2.webp" alt="" aria-hidden="true" loading="lazy"
-                decoding="async">
-            <!-- The window the sheet is revealed through as it unrolls (see
-                 "scroll cards" in styles.css). -->
-            <div class="royale-scroll__window">
-                <div class="royale-scroll__sheet">
-                    <h2 class="royale-scroll__name" id="ryGroomCardName">Chi. Kaushik Sharma</h2>
-
-                    <p class="royale-scroll__block">
-                        <span class="royale-scroll__rel" id="ryGroomRelLabel">Son of</span>
-                        <span class="royale-scroll__elder" id="ryGroomParentA">Shri Ramesh Chandra Sharma</span>
-                        <span class="royale-scroll__amp" id="ryGroomParentJoin">&amp;</span>
-                        <span class="royale-scroll__elder" id="ryGroomParentB">Smt. Sunita Sharma</span>
-                    </p>
-
-                    <p class="royale-scroll__block">
-                        <span class="royale-scroll__rel" id="ryGroomGrandLabel">Grandson of</span>
-                        <span class="royale-scroll__elder" id="ryGroomGrandA">Late Shri Pandit Brij Mohan Sharma</span>
-                        <span class="royale-scroll__amp" id="ryGroomGrandJoin">&amp;</span>
-                        <span class="royale-scroll__elder" id="ryGroomGrandB">Late Smt. Kamla Devi Sharma</span>
-                    </p>
-
-                    <img class="royale-scroll__divider" src="media/divider.webp" alt="" aria-hidden="true" loading="lazy"
-                        decoding="async">
-                </div>
-            </div>
-
-            <div class="royale-scroll__rod royale-scroll__rod--top" aria-hidden="true">
-                <img class="royale-scroll__knob royale-scroll__knob--left" src="media/knob-left%201.svg" alt=""
-                    draggable="false">
-                <img class="royale-scroll__roll" src="media/roll-top1.svg" alt="" draggable="false">
-                <img class="royale-scroll__knob royale-scroll__knob--right" src="media/knob%203.svg" alt=""
-                    draggable="false">
-            </div>
-            <div class="royale-scroll__roller" aria-hidden="true">
-                <div class="royale-scroll__rod royale-scroll__rod--bottom">
-                    <img class="royale-scroll__knob royale-scroll__knob--left" src="media/knob-left%201.svg" alt=""
-                        draggable="false">
-                    <img class="royale-scroll__roll" src="media/roll-top1.svg" alt="" draggable="false">
-                    <img class="royale-scroll__knob royale-scroll__knob--right" src="media/knob%203.svg" alt=""
-                        draggable="false">
-                </div>
-            </div>
-        </article>
 
         <article class="royale-scroll" id="ryBrideCard" data-card="brideFamily">
             <!-- Behind the sheet and centred on the card: what shows while the
@@ -253,7 +206,7 @@
                  "scroll cards" in styles.css). -->
             <div class="royale-scroll__window">
                 <div class="royale-scroll__sheet">
-                    <h2 class="royale-scroll__name" id="ryBrideCardName">Kum. Harsh Lalwala Verma</h2>
+                    <h2 class="royale-scroll__name" id="ryBrideCardName">Kum. Rohan Verma</h2>
 
                     <p class="royale-scroll__block">
                         <span class="royale-scroll__rel" id="ryBrideRelLabel">Daughter of</span>
@@ -269,8 +222,8 @@
                         <span class="royale-scroll__elder" id="ryBrideGrandB">Late Smt. Shanti Devi Verma</span>
                     </p>
 
-                    <img class="royale-scroll__divider" src="media/divider.webp" alt="" aria-hidden="true" loading="lazy"
-                        decoding="async">
+                    <img class="royale-scroll__divider" src="media/divider.webp" alt="" aria-hidden="true"
+                        loading="lazy" decoding="async">
                 </div>
             </div>
 
@@ -291,6 +244,55 @@
                 </div>
             </div>
         </article>
+
+        <article class="royale-scroll" id="ryGroomCard" data-card="groomFamily">
+            <!-- Behind the sheet and centred on the card: what shows while the
+                 scroll is still closed, and covered as it unrolls over it. -->
+            <img class="royale-scroll__bloom" src="media/floral2.webp" alt="" aria-hidden="true" loading="lazy"
+                decoding="async">
+            <!-- The window the sheet is revealed through as it unrolls (see
+                 "scroll cards" in styles.css). -->
+            <div class="royale-scroll__window">
+                <div class="royale-scroll__sheet">
+                    <h2 class="royale-scroll__name" id="ryGroomCardName">Chi. Drashti Shah</h2>
+
+                    <p class="royale-scroll__block">
+                        <span class="royale-scroll__rel" id="ryGroomRelLabel">Son of</span>
+                        <span class="royale-scroll__elder" id="ryGroomParentA">Shri Ramesh Chandra Sharma</span>
+                        <span class="royale-scroll__amp" id="ryGroomParentJoin">&amp;</span>
+                        <span class="royale-scroll__elder" id="ryGroomParentB">Smt. Sunita Sharma</span>
+                    </p>
+
+                    <p class="royale-scroll__block">
+                        <span class="royale-scroll__rel" id="ryGroomGrandLabel">Grandson of</span>
+                        <span class="royale-scroll__elder" id="ryGroomGrandA">Late Shri Pandit Brij Mohan Sharma</span>
+                        <span class="royale-scroll__amp" id="ryGroomGrandJoin">&amp;</span>
+                        <span class="royale-scroll__elder" id="ryGroomGrandB">Late Smt. Kamla Devi Sharma</span>
+                    </p>
+
+                    <img class="royale-scroll__divider" src="media/divider.webp" alt="" aria-hidden="true"
+                        loading="lazy" decoding="async">
+                </div>
+            </div>
+
+            <div class="royale-scroll__rod royale-scroll__rod--top" aria-hidden="true">
+                <img class="royale-scroll__knob royale-scroll__knob--left" src="media/knob-left%201.svg" alt=""
+                    draggable="false">
+                <img class="royale-scroll__roll" src="media/roll-top1.svg" alt="" draggable="false">
+                <img class="royale-scroll__knob royale-scroll__knob--right" src="media/knob%203.svg" alt=""
+                    draggable="false">
+            </div>
+            <div class="royale-scroll__roller" aria-hidden="true">
+                <div class="royale-scroll__rod royale-scroll__rod--bottom">
+                    <img class="royale-scroll__knob royale-scroll__knob--left" src="media/knob-left%201.svg" alt=""
+                        draggable="false">
+                    <img class="royale-scroll__roll" src="media/roll-top1.svg" alt="" draggable="false">
+                    <img class="royale-scroll__knob royale-scroll__knob--right" src="media/knob%203.svg" alt=""
+                        draggable="false">
+                </div>
+            </div>
+        </article>
+
     </section>
 
     <!-- The date reveal: three plaques that stay EMPTY until the guest presses
@@ -341,26 +343,32 @@
                 <button class="royale-date__btn ry-plaque" id="ryRevealBtn" type="button">
                     <svg class="ry-plaque__frame" viewBox="0 0 300 78" fill="none" focusable="false">
                         <g filter="url(#ryRevealInset)">
-                            <path class="ry-plaque__fill" d="M8 34C6.5 36.5 6 38.5 4 39C6 39.5 6.5 41.5 8 44C9.5 46.5 10 49 12.5 49C12.6667 53.3333 15.8 62 27 62C26.8333 66 28.6 74 37 74H263C271.4 74 273.167 66 273 62C284.2 62 287.333 53.3333 287.5 49C290 49 290.5 46.5 292 44C293.5 41.5 294 39.5 296 39C294 38.5 293.5 36.5 292 34C290.5 31.5 290 29 287.5 29C287.333 24.6667 284.2 16 273 16C273.167 12 271.4 4 263 4H37C28.6 4 26.8333 12 27 16C15.8 16 12.6667 24.6667 12.5 29C10 29 9.5 31.5 8 34Z"/>
-                            <path d="M263 2C267.981 2 271.145 4.44 272.937 7.4854C274.202 9.6369 274.772 12.0548 274.947 14.085C280.075 14.5379 283.629 16.7741 285.938 19.6123C287.975 22.1148 288.979 24.9996 289.342 27.3438C289.618 27.4542 289.883 27.588 290.135 27.751C290.87 28.2274 291.393 28.8593 291.789 29.4531C292.178 30.0368 292.511 30.6895 292.8 31.2598C293.105 31.8629 293.384 32.4193 293.715 32.9707C294.122 33.6496 294.46 34.2913 294.745 34.8311C295.042 35.3931 295.268 35.8159 295.495 36.1689C295.917 36.8249 296.177 36.9825 296.485 37.0596C297.376 37.2822 298 38.0823 298 39C298 39.9177 297.376 40.7178 296.485 40.9404C296.177 41.0175 295.917 41.1751 295.495 41.8311C295.268 42.1841 295.042 42.6069 294.745 43.1689C294.46 43.7087 294.122 44.3504 293.715 45.0293C293.384 45.5807 293.105 46.1371 292.8 46.7402C292.511 47.3105 292.178 47.9632 291.789 48.5469C291.393 49.1407 290.87 49.7726 290.135 50.249C289.883 50.4119 289.618 50.5449 289.342 50.6553C288.979 52.9996 287.975 55.8849 285.938 58.3877C283.629 61.2258 280.075 63.4611 274.947 63.9141C274.772 65.9444 274.203 68.3627 272.937 70.5146C271.145 73.56 267.981 76 263 76H37C32.0188 76 28.8553 73.56 27.0635 70.5146C25.7974 68.3627 25.2269 65.9445 25.0518 63.9141C19.925 63.4609 16.3713 61.2257 14.0615 58.3877C12.0246 55.8848 11.0201 52.9997 10.6572 50.6553C10.3815 50.5449 10.1163 50.4118 9.8652 50.249C9.1302 49.7726 8.6068 49.1407 8.2109 48.5469C7.8218 47.9632 7.4891 47.3105 7.2002 46.7402C6.8946 46.1371 6.616 45.5807 6.2852 45.0293C5.8778 44.3504 5.5402 43.7087 5.2549 43.1689C4.9578 42.6069 4.7319 42.1841 4.5049 41.8311C4.0831 41.1751 3.8229 41.0175 3.5146 40.9404C2.6244 40.7178 2 39.9177 2 39C2 38.0823 2.6244 37.2822 3.5146 37.0596C3.8229 36.9825 4.0831 36.8249 4.5049 36.1689C4.7319 35.8159 4.9578 35.3931 5.2549 34.8311C5.5402 34.2913 5.8778 33.6496 6.2852 32.9707C6.616 32.4193 6.8946 31.8629 7.2002 31.2598C7.4891 30.6895 7.8218 30.0368 8.2109 29.4531C8.6068 28.8593 9.1302 28.2274 9.8652 27.751C10.1164 27.5882 10.3814 27.4541 10.6572 27.3438C11.0202 24.9995 12.0248 22.1148 14.0615 19.6123C16.3713 16.7743 19.9249 14.5381 25.0518 14.085C25.227 12.0548 25.7976 9.6369 27.0635 7.4854C28.8553 4.44 32.0188 2 37 2H263Z" stroke="url(#ryRevealEdge)" stroke-width="4" stroke-linejoin="round"/>
+                            <path class="ry-plaque__fill"
+                                d="M8 34C6.5 36.5 6 38.5 4 39C6 39.5 6.5 41.5 8 44C9.5 46.5 10 49 12.5 49C12.6667 53.3333 15.8 62 27 62C26.8333 66 28.6 74 37 74H263C271.4 74 273.167 66 273 62C284.2 62 287.333 53.3333 287.5 49C290 49 290.5 46.5 292 44C293.5 41.5 294 39.5 296 39C294 38.5 293.5 36.5 292 34C290.5 31.5 290 29 287.5 29C287.333 24.6667 284.2 16 273 16C273.167 12 271.4 4 263 4H37C28.6 4 26.8333 12 27 16C15.8 16 12.6667 24.6667 12.5 29C10 29 9.5 31.5 8 34Z" />
+                            <path
+                                d="M263 2C267.981 2 271.145 4.44 272.937 7.4854C274.202 9.6369 274.772 12.0548 274.947 14.085C280.075 14.5379 283.629 16.7741 285.938 19.6123C287.975 22.1148 288.979 24.9996 289.342 27.3438C289.618 27.4542 289.883 27.588 290.135 27.751C290.87 28.2274 291.393 28.8593 291.789 29.4531C292.178 30.0368 292.511 30.6895 292.8 31.2598C293.105 31.8629 293.384 32.4193 293.715 32.9707C294.122 33.6496 294.46 34.2913 294.745 34.8311C295.042 35.3931 295.268 35.8159 295.495 36.1689C295.917 36.8249 296.177 36.9825 296.485 37.0596C297.376 37.2822 298 38.0823 298 39C298 39.9177 297.376 40.7178 296.485 40.9404C296.177 41.0175 295.917 41.1751 295.495 41.8311C295.268 42.1841 295.042 42.6069 294.745 43.1689C294.46 43.7087 294.122 44.3504 293.715 45.0293C293.384 45.5807 293.105 46.1371 292.8 46.7402C292.511 47.3105 292.178 47.9632 291.789 48.5469C291.393 49.1407 290.87 49.7726 290.135 50.249C289.883 50.4119 289.618 50.5449 289.342 50.6553C288.979 52.9996 287.975 55.8849 285.938 58.3877C283.629 61.2258 280.075 63.4611 274.947 63.9141C274.772 65.9444 274.203 68.3627 272.937 70.5146C271.145 73.56 267.981 76 263 76H37C32.0188 76 28.8553 73.56 27.0635 70.5146C25.7974 68.3627 25.2269 65.9445 25.0518 63.9141C19.925 63.4609 16.3713 61.2257 14.0615 58.3877C12.0246 55.8848 11.0201 52.9997 10.6572 50.6553C10.3815 50.5449 10.1163 50.4118 9.8652 50.249C9.1302 49.7726 8.6068 49.1407 8.2109 48.5469C7.8218 47.9632 7.4891 47.3105 7.2002 46.7402C6.8946 46.1371 6.616 45.5807 6.2852 45.0293C5.8778 44.3504 5.5402 43.7087 5.2549 43.1689C4.9578 42.6069 4.7319 42.1841 4.5049 41.8311C4.0831 41.1751 3.8229 41.0175 3.5146 40.9404C2.6244 40.7178 2 39.9177 2 39C2 38.0823 2.6244 37.2822 3.5146 37.0596C3.8229 36.9825 4.0831 36.8249 4.5049 36.1689C4.7319 35.8159 4.9578 35.3931 5.2549 34.8311C5.5402 34.2913 5.8778 33.6496 6.2852 32.9707C6.616 32.4193 6.8946 31.8629 7.2002 31.2598C7.4891 30.6895 7.8218 30.0368 8.2109 29.4531C8.6068 28.8593 9.1302 28.2274 9.8652 27.751C10.1164 27.5882 10.3814 27.4541 10.6572 27.3438C11.0202 24.9995 12.0248 22.1148 14.0615 19.6123C16.3713 16.7743 19.9249 14.5381 25.0518 14.085C25.227 12.0548 25.7976 9.6369 27.0635 7.4854C28.8553 4.44 32.0188 2 37 2H263Z"
+                                stroke="url(#ryRevealEdge)" stroke-width="4" stroke-linejoin="round" />
                         </g>
                         <defs>
-                            <filter id="ryRevealInset" x="0" y="0" width="300" height="86" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
-                                <feFlood flood-opacity="0" result="BackgroundImageFix"/>
-                                <feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
-                                <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
-                                <feOffset dy="8"/>
-                                <feGaussianBlur stdDeviation="6"/>
-                                <feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
-                                <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/>
-                                <feBlend mode="normal" in2="shape" result="effect1_innerShadow"/>
+                            <filter id="ryRevealInset" x="0" y="0" width="300" height="86" filterUnits="userSpaceOnUse"
+                                color-interpolation-filters="sRGB">
+                                <feFlood flood-opacity="0" result="BackgroundImageFix" />
+                                <feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape" />
+                                <feColorMatrix in="SourceAlpha" type="matrix"
+                                    values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha" />
+                                <feOffset dy="8" />
+                                <feGaussianBlur stdDeviation="6" />
+                                <feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1" />
+                                <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0" />
+                                <feBlend mode="normal" in2="shape" result="effect1_innerShadow" />
                             </filter>
-                            <linearGradient id="ryRevealEdge" x1="315" y1="39" x2="-9" y2="38.9999" gradientUnits="userSpaceOnUse">
-                                <stop class="ry-plaque__edge"/>
-                                <stop class="ry-plaque__shine" offset="0.183134"/>
-                                <stop class="ry-plaque__edge" offset="0.525864"/>
-                                <stop class="ry-plaque__shine" offset="0.790922"/>
-                                <stop class="ry-plaque__edge" offset="1"/>
+                            <linearGradient id="ryRevealEdge" x1="315" y1="39" x2="-9" y2="38.9999"
+                                gradientUnits="userSpaceOnUse">
+                                <stop class="ry-plaque__edge" />
+                                <stop class="ry-plaque__shine" offset="0.183134" />
+                                <stop class="ry-plaque__edge" offset="0.525864" />
+                                <stop class="ry-plaque__shine" offset="0.790922" />
+                                <stop class="ry-plaque__edge" offset="1" />
                             </linearGradient>
                         </defs>
                     </svg>
@@ -414,8 +422,7 @@
                         <div class="gframe__face">
                             <div class="gframe__lip">
                                 <figure class="gframe__mat">
-                                    <div class="gframe__photo"><span class="gframe__placeholder">Your photo here</span>
-                                    </div>
+                                    <div class="gframe__photo"><img class="gframe__img" src="media/howitstarted.jpeg" alt="" draggable="false"></div>
                                     <figcaption class="gframe__caption">#howitstarted</figcaption>
                                 </figure>
                             </div>
@@ -438,8 +445,7 @@
                         <div class="gframe__face">
                             <div class="gframe__lip">
                                 <figure class="gframe__mat">
-                                    <div class="gframe__photo"><span class="gframe__placeholder">Your photo here</span>
-                                    </div>
+                                    <div class="gframe__photo"><img class="gframe__img" src="media/adventures.jpeg" alt="" draggable="false"></div>
                                     <figcaption class="gframe__caption">#adventures</figcaption>
                                 </figure>
                             </div>
@@ -485,8 +491,7 @@
                         <div class="gframe__face">
                             <div class="gframe__lip">
                                 <figure class="gframe__mat">
-                                    <div class="gframe__photo"><span class="gframe__placeholder">Your photo here</span>
-                                    </div>
+                                    <div class="gframe__photo"><img class="gframe__img" src="media/thelittlethings.jpeg" alt="" draggable="false"></div>
                                     <figcaption class="gframe__caption">#thelittlethings</figcaption>
                                 </figure>
                             </div>
@@ -509,8 +514,7 @@
                         <div class="gframe__face">
                             <div class="gframe__lip">
                                 <figure class="gframe__mat">
-                                    <div class="gframe__photo"><span class="gframe__placeholder">Your photo here</span>
-                                    </div>
+                                    <div class="gframe__photo"><img class="gframe__img" src="media/everyday.jpeg" alt="" draggable="false"></div>
                                     <figcaption class="gframe__caption">#everyday</figcaption>
                                 </figure>
                             </div>
@@ -556,8 +560,7 @@
                         <div class="gframe__face">
                             <div class="gframe__lip">
                                 <figure class="gframe__mat">
-                                    <div class="gframe__photo"><span class="gframe__placeholder">Your photo here</span>
-                                    </div>
+                                    <div class="gframe__photo"><img class="gframe__img" src="media/foreverbegins.jpeg" alt="" draggable="false"></div>
                                     <figcaption class="gframe__caption">#foreverbegins</figcaption>
                                 </figure>
                             </div>
@@ -580,8 +583,7 @@
                         <div class="gframe__face">
                             <div class="gframe__lip">
                                 <figure class="gframe__mat">
-                                    <div class="gframe__photo"><span class="gframe__placeholder">Your photo here</span>
-                                    </div>
+                                    <div class="gframe__photo"><img class="gframe__img" src="media/usforever.jpeg" alt="" draggable="false"></div>
                                     <figcaption class="gframe__caption">#usforever</figcaption>
                                 </figure>
                             </div>
@@ -808,8 +810,8 @@
                         <p class="royale-scroll__line">Shri Rajendra Mehta &amp; Family (Mama-Mami)</p>
                     </div>
 
-                    <img class="royale-scroll__divider" src="media/divider.webp" alt="" aria-hidden="true" loading="lazy"
-                        decoding="async">
+                    <img class="royale-scroll__divider" src="media/divider.webp" alt="" aria-hidden="true"
+                        loading="lazy" decoding="async">
                 </div>
             </div>
 
@@ -845,8 +847,8 @@
                     <p class="royale-scroll__note" id="ryNoteText">We can’t wait to celebrate this special day with you.
                         Thank you for being part of our journey.</p>
 
-                    <img class="royale-scroll__divider" src="media/divider.webp" alt="" aria-hidden="true" loading="lazy"
-                        decoding="async">
+                    <img class="royale-scroll__divider" src="media/divider.webp" alt="" aria-hidden="true"
+                        loading="lazy" decoding="async">
                 </div>
             </div>
 
@@ -949,7 +951,7 @@
          frames it builds. -->
     <script src="config.js"></script>
     <script src="platform-adapter.js"></script>
-    <script src="../_platform/fit-text.js"></script>
+    <script src="./_platform/fit-text.js"></script>
     <script src="render.js"></script>
 
     <script src="app.js"></script>
@@ -961,24 +963,25 @@
          Lenis for the page's own glide, all three shared from _platform (the
          same copies rose-invitation loads). scroll.js is the only thing that
          uses them, and it stands down without them. -->
-    <script src="../_platform/vendor/gsap.min.js"></script>
-    <script src="../_platform/vendor/ScrollTrigger.min.js"></script>
-    <script src="../_platform/vendor/lenis.min.js"></script>
+    <script src="./_platform/vendor/gsap.min.js"></script>
+    <script src="./_platform/vendor/ScrollTrigger.min.js"></script>
+    <script src="./_platform/vendor/lenis.min.js"></script>
     <script src="scroll.js"></script>
     <script src="outro.js"></script>
 
     <!-- Shared platform chrome: the toolbar, the RSVP block, the editing
          mechanics editor.js builds on, and the background-music control. -->
-    <script src="../_platform/toolbar.js"></script>
-    <script src="../_platform/rsvp.js"></script>
-    <script src="../_platform/date-display.js"></script>
-    <script src="../_platform/editor-kit.js"></script>
+    <script src="./_platform/toolbar.js"></script>
+    <script src="./_platform/rsvp.js"></script>
+    <script src="./_platform/date-display.js"></script>
+    <script src="./_platform/editor-kit.js"></script>
     <script src="editor.js"></script>
-    <script src="../_platform/music.js"></script>
-    <script src="../_platform/scroll-cue.js"></script>
+    <script src="./_platform/music.js"></script>
+    <script src="./_platform/scroll-cue.js"></script>
     <script>if (window.BalconyMusic) window.BalconyMusic.mount(window.Royale);</script>
 </body>
 
 
 <!-- Mirrored from https://www.itsbalcony.com/templates/royale/index.html by HTTrack Website Copier/3.x [XR&CO], Wed, 02 Dec 2026 10:48:43 GMT -->
+
 </html>
