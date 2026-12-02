@@ -173,9 +173,9 @@
             <!-- tabindex=-1 so app.js can hand focus here after the gate opens,
                  rather than leaving a keyboard user on a removed element. -->
             <h1 class="royale-couple" id="ryCouple" tabindex="-1">
-                <span class="royale-couple__name" id="ryBrideName">Rohan</span>
+                <span class="royale-couple__name" id="ryGroomName">Rohan</span>
                 <span class="royale-couple__amp">&amp;</span>
-                <span class="royale-couple__name" id="ryGroomName">Drashti</span>
+                <span class="royale-couple__name" id="ryBrideName">Drashti</span>
             </h1>
         </div>
 
@@ -196,6 +196,54 @@
          (app.js / styles.css "scroll cards"). Same content, ids pattern and
          order as papercut's family cards. -->
     <section class="royale-scrolls royale-families" aria-label="The families">
+
+        <article class="royale-scroll" id="ryGroomCard" data-card="groomFamily">
+            <!-- Behind the sheet and centred on the card: what shows while the
+                 scroll is still closed, and covered as it unrolls over it. -->
+            <img class="royale-scroll__bloom" src="media/floral2.webp" alt="" aria-hidden="true" loading="lazy"
+                decoding="async">
+            <!-- The window the sheet is revealed through as it unrolls (see
+                 "scroll cards" in styles.css). -->
+            <div class="royale-scroll__window">
+                <div class="royale-scroll__sheet">
+                    <h2 class="royale-scroll__name" id="ryGroomCardName">Chi. Drashti Shah</h2>
+
+                    <p class="royale-scroll__block">
+                        <span class="royale-scroll__rel" id="ryGroomRelLabel">Son of</span>
+                        <span class="royale-scroll__elder" id="ryGroomParentA">Shri Ramesh Chandra Sharma</span>
+                        <span class="royale-scroll__amp" id="ryGroomParentJoin">&amp;</span>
+                        <span class="royale-scroll__elder" id="ryGroomParentB">Smt. Sunita Sharma</span>
+                    </p>
+
+                    <p class="royale-scroll__block">
+                        <span class="royale-scroll__rel" id="ryGroomGrandLabel">Grandson of</span>
+                        <span class="royale-scroll__elder" id="ryGroomGrandA">Late Shri Pandit Brij Mohan Sharma</span>
+                        <span class="royale-scroll__amp" id="ryGroomGrandJoin">&amp;</span>
+                        <span class="royale-scroll__elder" id="ryGroomGrandB">Late Smt. Kamla Devi Sharma</span>
+                    </p>
+
+                    <img class="royale-scroll__divider" src="media/divider.webp" alt="" aria-hidden="true"
+                        loading="lazy" decoding="async">
+                </div>
+            </div>
+
+            <div class="royale-scroll__rod royale-scroll__rod--top" aria-hidden="true">
+                <img class="royale-scroll__knob royale-scroll__knob--left" src="media/knob-left%201.svg" alt=""
+                    draggable="false">
+                <img class="royale-scroll__roll" src="media/roll-top1.svg" alt="" draggable="false">
+                <img class="royale-scroll__knob royale-scroll__knob--right" src="media/knob%203.svg" alt=""
+                    draggable="false">
+            </div>
+            <div class="royale-scroll__roller" aria-hidden="true">
+                <div class="royale-scroll__rod royale-scroll__rod--bottom">
+                    <img class="royale-scroll__knob royale-scroll__knob--left" src="media/knob-left%201.svg" alt=""
+                        draggable="false">
+                    <img class="royale-scroll__roll" src="media/roll-top1.svg" alt="" draggable="false">
+                    <img class="royale-scroll__knob royale-scroll__knob--right" src="media/knob%203.svg" alt=""
+                        draggable="false">
+                </div>
+            </div>
+        </article>
 
         <article class="royale-scroll" id="ryBrideCard" data-card="brideFamily">
             <!-- Behind the sheet and centred on the card: what shows while the
@@ -245,53 +293,7 @@
             </div>
         </article>
 
-        <article class="royale-scroll" id="ryGroomCard" data-card="groomFamily">
-            <!-- Behind the sheet and centred on the card: what shows while the
-                 scroll is still closed, and covered as it unrolls over it. -->
-            <img class="royale-scroll__bloom" src="media/floral2.webp" alt="" aria-hidden="true" loading="lazy"
-                decoding="async">
-            <!-- The window the sheet is revealed through as it unrolls (see
-                 "scroll cards" in styles.css). -->
-            <div class="royale-scroll__window">
-                <div class="royale-scroll__sheet">
-                    <h2 class="royale-scroll__name" id="ryGroomCardName">Chi. Drashti Shah</h2>
 
-                    <p class="royale-scroll__block">
-                        <span class="royale-scroll__rel" id="ryGroomRelLabel">Son of</span>
-                        <span class="royale-scroll__elder" id="ryGroomParentA">Shri Ramesh Chandra Sharma</span>
-                        <span class="royale-scroll__amp" id="ryGroomParentJoin">&amp;</span>
-                        <span class="royale-scroll__elder" id="ryGroomParentB">Smt. Sunita Sharma</span>
-                    </p>
-
-                    <p class="royale-scroll__block">
-                        <span class="royale-scroll__rel" id="ryGroomGrandLabel">Grandson of</span>
-                        <span class="royale-scroll__elder" id="ryGroomGrandA">Late Shri Pandit Brij Mohan Sharma</span>
-                        <span class="royale-scroll__amp" id="ryGroomGrandJoin">&amp;</span>
-                        <span class="royale-scroll__elder" id="ryGroomGrandB">Late Smt. Kamla Devi Sharma</span>
-                    </p>
-
-                    <img class="royale-scroll__divider" src="media/divider.webp" alt="" aria-hidden="true"
-                        loading="lazy" decoding="async">
-                </div>
-            </div>
-
-            <div class="royale-scroll__rod royale-scroll__rod--top" aria-hidden="true">
-                <img class="royale-scroll__knob royale-scroll__knob--left" src="media/knob-left%201.svg" alt=""
-                    draggable="false">
-                <img class="royale-scroll__roll" src="media/roll-top1.svg" alt="" draggable="false">
-                <img class="royale-scroll__knob royale-scroll__knob--right" src="media/knob%203.svg" alt=""
-                    draggable="false">
-            </div>
-            <div class="royale-scroll__roller" aria-hidden="true">
-                <div class="royale-scroll__rod royale-scroll__rod--bottom">
-                    <img class="royale-scroll__knob royale-scroll__knob--left" src="media/knob-left%201.svg" alt=""
-                        draggable="false">
-                    <img class="royale-scroll__roll" src="media/roll-top1.svg" alt="" draggable="false">
-                    <img class="royale-scroll__knob royale-scroll__knob--right" src="media/knob%203.svg" alt=""
-                        draggable="false">
-                </div>
-            </div>
-        </article>
 
     </section>
 
@@ -422,7 +424,8 @@
                         <div class="gframe__face">
                             <div class="gframe__lip">
                                 <figure class="gframe__mat">
-                                    <div class="gframe__photo"><img class="gframe__img" src="media/howitstarted.jpeg" alt="" draggable="false"></div>
+                                    <div class="gframe__photo"><img class="gframe__img" src="media/howitstarted.jpeg"
+                                            alt="" draggable="false"></div>
                                     <figcaption class="gframe__caption">#howitstarted</figcaption>
                                 </figure>
                             </div>
@@ -445,7 +448,8 @@
                         <div class="gframe__face">
                             <div class="gframe__lip">
                                 <figure class="gframe__mat">
-                                    <div class="gframe__photo"><img class="gframe__img" src="media/adventures.jpeg" alt="" draggable="false"></div>
+                                    <div class="gframe__photo"><img class="gframe__img" src="media/adventures.jpeg"
+                                            alt="" draggable="false"></div>
                                     <figcaption class="gframe__caption">#adventures</figcaption>
                                 </figure>
                             </div>
@@ -491,7 +495,8 @@
                         <div class="gframe__face">
                             <div class="gframe__lip">
                                 <figure class="gframe__mat">
-                                    <div class="gframe__photo"><img class="gframe__img" src="media/thelittlethings.jpeg" alt="" draggable="false"></div>
+                                    <div class="gframe__photo"><img class="gframe__img" src="media/thelittlethings.jpeg"
+                                            alt="" draggable="false"></div>
                                     <figcaption class="gframe__caption">#thelittlethings</figcaption>
                                 </figure>
                             </div>
@@ -514,7 +519,8 @@
                         <div class="gframe__face">
                             <div class="gframe__lip">
                                 <figure class="gframe__mat">
-                                    <div class="gframe__photo"><img class="gframe__img" src="media/everyday.jpeg" alt="" draggable="false"></div>
+                                    <div class="gframe__photo"><img class="gframe__img" src="media/everyday.jpeg" alt=""
+                                            draggable="false"></div>
                                     <figcaption class="gframe__caption">#everyday</figcaption>
                                 </figure>
                             </div>
@@ -560,7 +566,8 @@
                         <div class="gframe__face">
                             <div class="gframe__lip">
                                 <figure class="gframe__mat">
-                                    <div class="gframe__photo"><img class="gframe__img" src="media/foreverbegins.jpeg" alt="" draggable="false"></div>
+                                    <div class="gframe__photo"><img class="gframe__img" src="media/foreverbegins.jpeg"
+                                            alt="" draggable="false"></div>
                                     <figcaption class="gframe__caption">#foreverbegins</figcaption>
                                 </figure>
                             </div>
@@ -583,7 +590,8 @@
                         <div class="gframe__face">
                             <div class="gframe__lip">
                                 <figure class="gframe__mat">
-                                    <div class="gframe__photo"><img class="gframe__img" src="media/usforever.jpeg" alt="" draggable="false"></div>
+                                    <div class="gframe__photo"><img class="gframe__img" src="media/usforever.jpeg"
+                                            alt="" draggable="false"></div>
                                     <figcaption class="gframe__caption">#usforever</figcaption>
                                 </figure>
                             </div>
@@ -631,9 +639,8 @@
                     <div class="ryc-card__foot">
                         <div class="ryc-card__where">
                             <p class="ryc-card__venue">Sharma Residence, Jaipur</p>
-                            <a class="ryc-card__map"
-                                href="../../../www.google.com/maps/search/index1d76.html?api=1&amp;query=Sharma%20Residence%2C%20Jaipur"
-                                target="_blank" rel="noopener" aria-label="Ring Ceremony venue on the map">
+                            <a class="ryc-card__map" href="https://maps.app.goo.gl/2D5PyqGZUBSADnbB7" target="_blank"
+                                rel="noopener" aria-label="Ring Ceremony venue on the map">
                                 <img src="media/location.svg" alt="" aria-hidden="true" loading="lazy" decoding="async">
                             </a>
                         </div>
@@ -657,9 +664,8 @@
                     <div class="ryc-card__foot">
                         <div class="ryc-card__where">
                             <p class="ryc-card__venue">Sharma Residence, Jaipur</p>
-                            <a class="ryc-card__map"
-                                href="../../../www.google.com/maps/search/index1d76.html?api=1&amp;query=Sharma%20Residence%2C%20Jaipur"
-                                target="_blank" rel="noopener" aria-label="Mehendi venue on the map">
+                            <a class="ryc-card__map" href="https://maps.app.goo.gl/2D5PyqGZUBSADnbB7" target="_blank"
+                                rel="noopener" aria-label="Mehendi venue on the map">
                                 <img src="media/location.svg" alt="" aria-hidden="true" loading="lazy" decoding="async">
                             </a>
                         </div>
@@ -683,9 +689,8 @@
                     <div class="ryc-card__foot">
                         <div class="ryc-card__where">
                             <p class="ryc-card__venue">Sharma Residence, Jaipur</p>
-                            <a class="ryc-card__map"
-                                href="../../../www.google.com/maps/search/index1d76.html?api=1&amp;query=Sharma%20Residence%2C%20Jaipur"
-                                target="_blank" rel="noopener" aria-label="Haldi venue on the map">
+                            <a class="ryc-card__map" href="https://maps.app.goo.gl/2D5PyqGZUBSADnbB7" target="_blank"
+                                rel="noopener" aria-label="Haldi venue on the map">
                                 <img src="media/location.svg" alt="" aria-hidden="true" loading="lazy" decoding="async">
                             </a>
                         </div>
@@ -882,14 +887,8 @@
          .social__icon), since the artwork itself is drawn in white. -->
     <section class="royale-social" aria-label="Follow the couple, the venues, and the dates">
         <div class="socials">
-            <button class="social" id="ryIgBtn" type="button" aria-label="Instagram">
-                <span class="social__icon social__icon--instagram" aria-hidden="true"></span>
-            </button>
             <button class="social" id="ryLocBtn" type="button" aria-label="Ceremony locations">
-                <span class="social__icon social__icon--location" aria-hidden="true"></span>
-            </button>
-            <button class="social" id="ryCalBtn" type="button" aria-label="Add ceremonies to calendar">
-                <span class="social__icon social__icon--calendar" aria-hidden="true"></span>
+                <img src="media/location.webp" class="social__icon social__icon--location" aria-hidden="true" />
             </button>
         </div>
     </section>
@@ -921,13 +920,13 @@
         </div>
         <!-- The same torn band at the foot as at the head, so the closing
              picture is bitten off at both ends. -->
-        <img class="ry-tear ry-tear--bottom" src="media/section_divider.svg" alt="" loading="lazy" decoding="async">
+        <!-- <img class="ry-tear ry-tear--bottom" src="media/section_divider.svg" alt="" loading="lazy" decoding="async"> -->
     </section>
 
     <!-- Shared platform RSVP - the host's RSVP events render here. Last on
          the page, under the closing picture: the invitation is read through
          to its send-off first, and the reply is what is left to do. -->
-    <div id="balcony-rsvp"></div>
+    <!-- <div id="balcony-rsvp"></div> -->
 
     <!-- One popup, refilled per button by social.js. Named ry-modal rather
          than modal: the shared platform toolbar loads its own chrome onto this
@@ -941,6 +940,15 @@
         </div>
     </div>
 
+    <footer class="royale-subfooter" aria-label="Website credit">
+        <p>
+            <span>Made by <strong>Web Vibe by Harsh</strong></span>
+            <span class="royale-subfooter__separator" aria-hidden="true">•</span>
+            <span>Digital Invites &amp; Web Design</span>
+            <span class="royale-subfooter__separator" aria-hidden="true">•</span>
+            <a href="https://www.webvibebyharsh.in/">webvibebyharsh.in</a>
+        </p>
+    </footer>
 
     <!-- The trial's saved draft, injected before the config reads it. -->
     <script>if (location.search.indexOf('trial=1') !== -1) document.write('<scr' + 'ipt src="/try/royale/draft.js"></scr' + 'ipt>');</script>

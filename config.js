@@ -207,8 +207,8 @@
 
     invocation: { symbol: 'ganesha', religion: 'hindu', script: 'devanagari', custom: '' },
 
-    brideName: 'Drashti',
     groomName: 'Rohan',
+    brideName: 'Drashti',
     // Derived (see syncDerived) - kept flat for the platform's own EventData.
     title: 'Rohan & Drashti',
     hostNames: ['Rohan', 'Drashti'],
@@ -269,14 +269,13 @@
     // The six rites, each on its own arched card. `art` is a path under this
     // template folder; the dates are absolute (the editor re-spaces them when
     // the wedding date moves).
-    ceremonies: [
-      { name: 'Ring Ceremony', art: 'media/ring_ceremony.webp', date: addDaysISO(VIVAAH_ISO, -2), time: '19:00', venue: 'Sharma Residence, Jaipur', mapUrl: '', enabled: true },
-      { name: 'Mehendi', art: 'media/mehendi.webp', date: addDaysISO(VIVAAH_ISO, -1), time: '11:00', venue: 'Sharma Residence, Jaipur', mapUrl: '', enabled: true },
-      { name: 'Haldi', art: 'media/haldi.webp', date: addDaysISO(VIVAAH_ISO, -1), time: '16:00', venue: 'Sharma Residence, Jaipur', mapUrl: '', enabled: true },
-      { name: 'Sangeet', art: 'media/sangeet.webp', date: addDaysISO(VIVAAH_ISO, -1), time: '19:30', venue: 'Sharma Residence, Jaipur', mapUrl: '', enabled: true },
-      { name: 'Vivaah', art: 'media/vivaah.webp', date: VIVAAH_ISO, time: '20:00', venue: 'Sharma Residence, Jaipur', mapUrl: '', enabled: true },
-      { name: 'Reception', art: 'media/reception.webp', date: addDaysISO(VIVAAH_ISO, 1), time: '20:00', venue: 'Sharma Residence, Jaipur', mapUrl: '', enabled: true },
-    ],
+ceremonies: [
+  { name: 'Ganesh Sthapna', art: 'media/ganesha.png', date: '2027-02-20', time: '08:00', venue: 'Duplex 27, Raghukul school Rd, Vadodara', mapUrl: '', enabled: true },
+  { name: 'Grah Shanti', art: 'media/reception.webp', date: '2027-02-20', time: '09:30', venue: 'Duplex 27, Raghukul school Rd, Vadodara', mapUrl: '', enabled: true },
+  { name: 'Sangeet Sandhya', art: 'media/sangeet.webp', date: '2027-02-20', time: '18:30', venue: 'Shreeji Party Plot, Vadodara', mapUrl: '', enabled: true },
+  { name: 'Haldi', art: 'media/haldi.webp', date: '2027-02-21', time: '08:00', venue: 'Shreeji Party Plot, Vadodara', mapUrl: '', enabled: true },
+  { name: 'Barat', art: 'media/vivaah.webp', date: '2027-02-21', time: '16:30', venue: 'Shreeji Party Plot, Vadodara', mapUrl: '', enabled: true },
+],
 
     compliments: {
       enabled: true,

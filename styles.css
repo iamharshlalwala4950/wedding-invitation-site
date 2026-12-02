@@ -131,8 +131,10 @@ html {
 
 body {
   margin: 0;
-  /* The positioning box for the page's motif below. */
+  /* The positioning box and stacking context for the page's motif below,
+     keeping its negative layer above the document canvas. */
   position: relative;
+  isolation: isolate;
 }
 
 /* --- the page's pattern ------------------------------------------------ */
@@ -157,8 +159,11 @@ body::before {
   z-index: -1;
   inset: 0;
   background-color: var(--royale-ink);
-  -webkit-mask: url("media/motif_tile.svg") repeat;
-  mask: url("media/motif_tile.svg") repeat;
+  -webkit-mask-image: url("media/motif_tile.svg");
+  mask-image: url("media/motif_tile.svg");
+  -webkit-mask-repeat: repeat;
+  mask-repeat: repeat;
+  mask-mode: alpha;
   -webkit-mask-size: var(--motif-tile);
   mask-size: var(--motif-tile);
   /* Centred on the page, a column down its middle, as on the doors. */
@@ -2063,7 +2068,7 @@ body::before {
   align-items: center;
   justify-content: flex-end;
   /* The design's gap between the name and the details below it. */
-  gap: 8cqw;
+  gap: 4cqw;
   padding: 0 4% 4%;
   text-align: center;
   color: var(--royale-ceremony-ink);
@@ -3026,10 +3031,17 @@ body::before {
   /* The symbol SVGs carry blank margin around the figure; 98u draws the
      Ganesha itself ~80u tall, as in the design. */
   width: calc(98 * var(--u));
-  aspect-ratio: 1 / 1;
+  height: calc(98 * var(--u));
   background-color: currentColor;
-  -webkit-mask: url("./symbols/_ganesha.svg") center / contain no-repeat;
-  mask: url("./symbols/_ganesha.svg") center / contain no-repeat;
+  -webkit-mask-image: url("symbols/_ganesha.svg");
+  mask-image: url("symbols/_ganesha.svg");
+  -webkit-mask-position: center;
+  mask-position: center;
+  -webkit-mask-size: contain;
+  mask-size: contain;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  mask-mode: alpha;
 }
 
 .royale-card__mantra,
@@ -3445,7 +3457,13 @@ body::before {
    paper the row sits on. No ground of its own - the page's cream and its
    motif carry straight on from the note card above. */
 .royale-social {
-  padding: clamp(30px, 6vw, 52px) 20px;
+      position: fixed;
+    right: 20px;
+    width: fit-content;
+    bottom: 20px;
+    height: fit-content;
+    z-index: 99;
+
 }
 
 .socials {
@@ -3487,8 +3505,8 @@ body::before {
   display: block;
   /* The flat 90px the lotus templates settled on, so the row is the same size
      in both. The artwork is square. */
-  width: 90px;
-  height: 90px;
+  width: 70px;
+  height: 70px;
   background-color: var(--royale-maroon);
   -webkit-mask: var(--icon) center / contain no-repeat;
   mask: var(--icon) center / contain no-repeat;
@@ -3500,7 +3518,7 @@ body::before {
 }
 
 .social__icon--location {
-  --icon: url("media/location.webp");
+      border-radius: 10px;
 }
 
 .social__icon--calendar {
@@ -3820,6 +3838,56 @@ body::before {
   .social:hover .social__icon,
   .social:focus-visible .social__icon {
     transform: none;
+  }
+}
+
+/* --- closing credit ----------------------------------------------------- */
+.royale-subfooter {
+  padding: clamp(18px, 3vw, 26px) 16px;
+  border-top: 1px solid rgb(140 90 44 / 0.28);
+  background: var(--royale-cream);
+  color: var(--royale-ink);
+  text-align: center;
+}
+
+.royale-subfooter p {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 6px 10px;
+  max-width: 100%;
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: clamp(11px, 2.8vw, 13px);
+  line-height: 1.6;
+}
+
+.royale-subfooter strong {
+  color: var(--royale-maroon);
+  font-weight: 600;
+}
+
+.royale-subfooter a {
+  color: var(--royale-maroon);
+  text-decoration-color: rgb(86 15 49 / 0.45);
+  text-underline-offset: 3px;
+  overflow-wrap: anywhere;
+}
+
+.royale-subfooter a:hover,
+.royale-subfooter a:focus-visible {
+  text-decoration-color: currentColor;
+}
+
+@media (max-width: 480px) {
+  .royale-subfooter p {
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .royale-subfooter__separator {
+    display: none;
   }
 }
 
