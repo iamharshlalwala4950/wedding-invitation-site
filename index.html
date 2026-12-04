@@ -34,27 +34,7 @@
 </head>
 
 <body>
-
-    <!-- FIRST in the document on purpose, the way papercut's cover is. For a
-         guest this changes nothing: the gate is position:fixed at z-index 10 -
-         the only z-index above 8 in this template - so it covers the page from
-         wherever it sits in the DOM. In EDIT mode it matters: editor.css drops
-         it into normal flow there, and then DOM order IS the host's scroll
-         order. At the end of the file it put the opening invocation, the guest
-         greeting and the invitation line BELOW every scene, which is the exact
-         reverse of the order a guest meets them in. -->
-    <!-- The gate: a fixed cover over the hero until it is tapped. Opening it
-         (app.js) slides the card - a band wrapped across the closed doors -
-         off the screen, then swings the two maroon doors open like the covers
-         of a book, sprigs and elephants painted on them, and finally opens
-         the two rectangular star-patterned flaps behind them. In portrait the
-         doors stand side by side and the card leaves upward; in landscape the
-         doors are stacked and the card leaves to the right. -->
     <div class="royale-gate" id="ryGate" role="button" tabindex="0" aria-label="Open the invitation">
-        <!-- "start" and "end" rather than top/bottom and left/right: the gate
-             turns on its side in landscape (see styles.css), so the first
-             flap is the top one in portrait and the left one in landscape,
-             and the first door the left one or the top one. -->
         <div class="royale-gate__flap royale-gate__flap--start" aria-hidden="true">
             <span class="royale-gate__flap-pattern"></span>
         </div>
